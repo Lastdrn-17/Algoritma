@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/DoublyCircularLinkedList/">
+    <Project Path="DoublyCircularLinkedList/Циклический двусвязный список.csproj" />
+  </Folder>
+  <Project Path="DoublyLinkedList/DoublyLinkedList.csproj" />
+  <Project Path="SinglyCircularLinkedList/SinglyCircularLinkedList.csproj" />
+  <Project Path="SinglyLinkedList/SinglyLinkedList.csproj" />
+</Solution>
